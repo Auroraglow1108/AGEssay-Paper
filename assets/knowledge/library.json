@@ -1,0 +1,62 @@
+[
+  {
+    "file": "s41467-024-45455-0.pdf",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "volume": "15:1212",
+    "authors": "Zhen Wang, Yu Guo, Xianzhao Liu, Wenchao Shu, Guangchao Han, Kan Ding, Subhrangsu Mukherjee, Nan Zhang, Hin-Lap Yip, Yuanping Yi, Harald Ade and Philip C. Y. Chow",
+    "doi": "10.1038/s41467-024-45455-0",
+    "title": "The role of interfacial donor–acceptor percolation in efficient and stable all-polymer solar cells",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "focus": "区分直接观察与机制解释。文章通过明确的反向对照比较不同聚集条件，并让机制解释回到实验与模拟所支持的范围。",
+    "pattern": "For mechanistic claims, name the compared conditions and distinguish the measured effect from the mechanism inferred from measurements and modeling."
+  },
+  {
+    "file": "s41598-024-58501-0.pdf",
+    "journal": "Scientific Reports",
+    "year": 2024,
+    "volume": "14:8308",
+    "authors": "Aleksandra Zwolska, Marek Półrolniczak and Leszek Kolendowicz",
+    "doi": "10.1038/s41598-024-58501-0",
+    "title": "Urban growth’s implications on land surface temperature in a medium-sized European city based on LCZ classification",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "focus": "在摘要和方法中交代研究地点、比较时段和数据来源。缩写先定义，定量比较写明时间范围及其对应的分组。",
+    "pattern": "For remote-sensing comparisons, verify that the location, period, source, measurement definition, and comparison group remain identifiable next to each quantified result."
+  },
+  {
+    "file": "s44284-024-00091-z.pdf",
+    "journal": "Nature Cities",
+    "year": 2024,
+    "volume": "1:522–532",
+    "authors": "Miao Yang, Chen Ren, Haorui Wang, Junqi Wang, Zhuangbo Feng, Prashant Kumar, Fariborz Haghighat and Shi-Jie Cao",
+    "doi": "10.1038/s44284-024-00091-z",
+    "title": "Mitigating urban heat island through neighboring rural land cover",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "focus": "把研究问题逐一写清，再在结果与讨论中对应回答，交代研究边界以及可能影响推论的因素。",
+    "pattern": "Where multiple numbered objectives are stated, trace each to its analysis and results. Match conclusions to the geographic, temporal, and methodological limits."
+  },
+  {
+    "file": "pone.0340060.pdf",
+    "journal": "PLOS One",
+    "year": 2026,
+    "volume": "21(2):e0340060",
+    "authors": "Regan Doyle, Tobias Leichtle, Stephan Pauleit and Hannes Taubenböck",
+    "doi": "10.1371/journal.pone.0340060",
+    "title": "The influence of city size versus urban form on land surface temperature variation and the surface urban heat island effect: A cross-city analysis of German cities",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "focus": "区分发现了什么与哪些关系未得到支持。不同尺度、变量与分析阶段的结论分别陈述。",
+    "pattern": "Distinguish a demonstrated pattern from a relationship the study did not confirm. Preserve the scope and the meaningful contrast when suggesting edits."
+  },
+  {
+    "file": "pone.0309115.pdf",
+    "journal": "PLOS ONE",
+    "year": 2024,
+    "volume": "19(10):e0309115",
+    "authors": "Danish Hameed, Allah Ditta, Muhammad Wasif Bajwa, Sibghat Ullah, M. A. Mujtaba, Yasser Fouad, M. A. Kalam and Manzoore Elahi M. Soudagar",
+    "doi": "10.1371/journal.pone.0309115",
+    "title": "Evaluation of self-cleaning mechanisms for improving performance of roof-mounted solar PV panels: A comparative study",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "focus": "写工程实验的对照组、实施条件和测量指标。报告改善幅度时说明参照对象，保留实验条件。",
+    "pattern": "For claims of engineering performance, check the benchmark, the test conditions, and which measured metric was improved. Preserve any stated bounds and units."
+  }
+]

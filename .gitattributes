@@ -1,0 +1,4 @@
+* text=auto
+*.onnx binary
+*.ttf binary
+*.otf binary
